@@ -1,0 +1,27 @@
+# --- Paper (ACM copyright — not redistributed; get it from the DOI) ---
+*.pdf
+
+# --- Notebook execution artifacts ---
+.ipynb_checkpoints/
+executed_*.ipynb
+*-checkpoint.ipynb
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipython/
+
+# --- Caches / datasets downloaded at runtime ---
+*.tar.gz
+*.fvecs
+data/
+.cache/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

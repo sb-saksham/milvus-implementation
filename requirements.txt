@@ -1,0 +1,14 @@
+# Pinned dependencies for replicate_milvus_attribute_filtering.ipynb
+# Tested on Python 3.14 (also works on 3.10–3.13). CPU-only; no GPU required.
+# If a pin is unavailable for your Python/OS, install the nearest patch release
+# of the same minor version (e.g. numpy 2.5.* , faiss-cpu 1.14.*).
+
+numpy==2.5.0
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.0
+faiss-cpu==1.14.3     # used ONLY to build the k-means coarse quantizer (paper, Sec. 3.1)
+tqdm==4.68.3
+
+# Notebook execution / verification (usually already present in a Jupyter setup):
+# jupyter, nbformat, nbconvert, ipykernel
