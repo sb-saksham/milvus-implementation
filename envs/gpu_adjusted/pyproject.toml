@@ -1,0 +1,21 @@
+[project]
+name = "milvus-lab-gpu-adjusted"
+version = "0.1.0"
+description = "Wang et al. (SIGMOD 2021), Milvus: A Purpose-Built Vector Data Management System. GPU-adjusted environment"
+requires-python = ">=3.12"
+dependencies = [
+    "torch==2.15.0",
+    "numpy==2.5.4",
+    "matplotlib==3.11.2",
+    "faiss-cpu==1.16.0",
+    "threadpoolctl==3.8.0",
+    "huggingface_hub==2.4.0",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu132", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true

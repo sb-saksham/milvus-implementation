@@ -1,0 +1,57 @@
+# Full scale: the first 100 million vectors of SIFT1B, as the paper's attribute-filtering experiment (§7.5).
+# A machine with 64+ GB of RAM, 50 GB of disk and a GPU.
+
+[data]
+dataset = "bigann"           # SIFT1B from corpus-texmex.irisa.fr [paper §7.1]
+n_base = 100000000
+
+[filter]                     # attribute filtering (§4.1, Figure 14)
+low = 0                      # a random attribute in [0, 10000] [paper §7.5]
+high = 10000
+rho = 10                     # partitions of the attribute range for strategy E [assumption]
+nlist_factor = 4.0           # nlist = factor × sqrt(n) [assumption: faiss's rule of thumb]
+theta = 0.5                  # [assumption]
+k = 50                       # [paper §7.5]
+target = 0.95                # every strategy tuned to recall >= 0.95 [paper §7.5]
+selectivities = [0.0, 0.5, 0.9, 0.99]
+tune_queries = 50
+eval_queries = 50
+n_ranges = 4
+rounds = 3
+k_large = 500                # the second sweep of Figure 14
+
+[multivector]                # §4.2, Figure 16: two 64-d vectors per entity (SIFT's two halves)
+n_base = 100000
+queries = 20
+k = 50                       # [paper §7.6]
+weights = [0.5, 0.5]         # [assumption: the paper does not print its weights]
+nra_shallow = 50             # NRA-50 [paper]
+nra_deep = 256               # the paper's NRA-2048, at this size
+img_threshold = 512          # IMG with a threshold twice the deep NRA's depth [paper: NRA-2048 vs IMG-4096]
+rounds = 3
+
+[cache]                      # §3.2.1
+n_base = 200000               # a subset four times the L3 cache [assumption: one query at a time over all the data costs seconds per query]
+n_queries = 100
+data_block = 65536
+rounds = 3
+
+[simd]                       # §3.2.2
+n_queries = 10
+rounds = 5
+
+[sq8h]                       # §3.4, Algorithm 1
+nlist = 1024
+nprobe = 32
+k = 50
+n_queries = 200
+batches = [1, 10, 100, 500]    # query batch sizes, all below the SQ8H threshold [paper: 1000]
+rounds = 5
+
+[smoke]
+data = { dataset = "sift1m_learn", n_base = 20000 }
+filter = { selectivities = [0.0, 0.9], tune_queries = 4, eval_queries = 4, n_ranges = 2, rounds = 1, k_large = 60 }
+multivector = { n_base = 4000, queries = 2, rounds = 1, nra_deep = 64, img_threshold = 128 }
+cache = { n_queries = 40, rounds = 1 }
+simd = { rounds = 1 }
+sq8h = { nlist = 64, n_queries = 20, batches = [1, 10], rounds = 1 }

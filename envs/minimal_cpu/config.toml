@@ -1,0 +1,52 @@
+# Minimal · CPU: one core, 2 GiB, about 5 minutes. SIFT1M's 100,000 learning vectors as the base.
+
+[data]
+dataset = "sift1m_learn"     # [assumption: the paper's filtering experiment uses SIFT10M/100M; SIFT1M is its public little sister]
+n_base = 100000
+
+[filter]                     # attribute filtering (§4.1, Figure 14)
+low = 0                      # a random attribute in [0, 10000] [paper §7.5]
+high = 10000
+rho = 10                     # partitions of the attribute range for strategy E [assumption]
+nlist_factor = 4.0           # nlist = factor × sqrt(n) [assumption: faiss's rule of thumb]
+theta = 0.5                  # [assumption]
+k = 50                       # [paper §7.5]
+target = 0.95                # every strategy tuned to recall >= 0.95 [paper §7.5]
+selectivities = [0.0, 0.5, 0.9, 0.99]
+tune_queries = 20
+eval_queries = 20
+n_ranges = 4
+rounds = 3
+
+[multivector]                # §4.2, Figure 16: two 64-d vectors per entity (SIFT's two halves)
+n_base = 20000
+queries = 10
+k = 50                       # [paper §7.6]
+weights = [0.5, 0.5]         # [assumption: the paper does not print its weights]
+nra_shallow = 50             # NRA-50 [paper]
+nra_deep = 128               # the paper's NRA-2048, at this size
+img_threshold = 256          # IMG with a threshold twice the deep NRA's depth [paper: NRA-2048 vs IMG-4096]
+rounds = 3
+
+[cache]                      # §3.2.1
+n_queries = 100              # [assumption: the paper's batch is 1000; one query at a time over 100K vectors costs ~0.25 s per query on one core]
+data_block = 65536
+rounds = 3
+
+[simd]                       # §3.2.2
+n_queries = 10
+rounds = 5
+
+[sq8h]                       # §3.4, Algorithm 1
+nlist = 256
+nprobe = 16
+k = 50
+n_queries = 200
+
+[smoke]
+data = { n_base = 20000 }
+filter = { selectivities = [0.0, 0.9], tune_queries = 4, eval_queries = 4, n_ranges = 2, rounds = 1 }
+multivector = { n_base = 4000, queries = 2, rounds = 1, nra_deep = 64, img_threshold = 128 }
+cache = { n_queries = 40, rounds = 1 }
+simd = { rounds = 1 }
+sq8h = { nlist = 64, n_queries = 20 }

@@ -1,0 +1,86 @@
+{
+ "notebook": "milvus_gpu_adjusted.ipynb",
+ "finished": "2026-11-18T16:06:02+0530",
+ "wall_seconds": 543.7,
+ "kernel_peak_rss_mib": 3450,
+ "python": "3.12.13",
+ "machine": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+ "cpu_limit": null,
+ "failed": null,
+ "cells": [
+  {
+   "cell": 3,
+   "start": "2026-11-18T10:26:59.079037Z",
+   "end": "2026-11-18T10:26:59.154278Z",
+   "error": false
+  },
+  {
+   "cell": 4,
+   "start": "2026-11-18T10:26:59.156930Z",
+   "end": "2026-11-18T10:27:02.910518Z",
+   "error": false
+  },
+  {
+   "cell": 7,
+   "start": "2026-11-18T10:27:02.913394Z",
+   "end": "2026-11-18T10:27:04.110322Z",
+   "error": false
+  },
+  {
+   "cell": 9,
+   "start": "2026-11-18T10:27:04.114254Z",
+   "end": "2026-11-18T10:33:28.740198Z",
+   "error": false
+  },
+  {
+   "cell": 11,
+   "start": "2026-11-18T10:33:28.790746Z",
+   "end": "2026-11-18T10:35:34.827737Z",
+   "error": false
+  },
+  {
+   "cell": 13,
+   "start": "2026-11-18T10:35:34.834463Z",
+   "end": "2026-11-18T10:35:38.174017Z",
+   "error": false
+  },
+  {
+   "cell": 15,
+   "start": "2026-11-18T10:35:38.176535Z",
+   "end": "2026-11-18T10:35:39.523415Z",
+   "error": false
+  },
+  {
+   "cell": 17,
+   "start": "2026-11-18T10:35:39.544735Z",
+   "end": "2026-11-18T10:35:59.190644Z",
+   "error": false
+  },
+  {
+   "cell": 19,
+   "start": "2026-11-18T10:35:59.199240Z",
+   "end": "2026-11-18T10:35:59.369025Z",
+   "error": false
+  },
+  {
+   "cell": 21,
+   "start": "2026-11-18T10:35:59.372251Z",
+   "end": "2026-11-18T10:35:59.394096Z",
+   "error": false
+  }
+ ],
+ "verdicts": {
+  "c1": "needs_full_scale",
+  "c2": "not_reproduced",
+  "c3": "not_reproduced",
+  "c4": "reproduced",
+  "c5": "reproduced",
+  "c6": "needs_full_scale",
+  "c7": "not_reproduced",
+  "c8": "reproduced",
+  "c9": "reproduced",
+  "c10": "reproduced",
+  "c11": "not_reproduced",
+  "c12": "reproduced"
+ }
+}

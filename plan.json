@@ -1,0 +1,46 @@
+[
+ {
+  "title": "Minimal · CPU",
+  "detail": "Attribute filtering A–E, multi-vector queries, cache blocking, SIMD, SQ8H and LSM snapshots on SIFT1M's 100,000 learning vectors · 1 CPU core, about a minute",
+  "path": "milvus_minimal_cpu.ipynb",
+  "files": [
+   "envs/minimal_cpu/pyproject.toml",
+   "envs/minimal_cpu/config.toml",
+   "milvuslab/__init__.py",
+   "milvuslab/config.py",
+   "milvuslab/cpu.py",
+   "milvuslab/data.py",
+   "milvuslab/exact.py",
+   "milvuslab/filtering.py",
+   "milvuslab/hybrid.py",
+   "milvuslab/lsm.py",
+   "milvuslab/multivector.py",
+   "milvuslab/timing.py",
+   "README.md",
+   "LICENSE",
+   "results.json",
+   "milvus_minimal_cpu.ipynb"
+  ]
+ },
+ {
+  "title": "GPU-adjusted",
+  "detail": "SIFT1M's 1,000,000 vectors: Figure 14's k = 50 and k = 500 sweeps, SQ8H against pure CPU and pure GPU across batch sizes · one 8 GB GPU",
+  "path": "milvus_gpu_adjusted.ipynb",
+  "files": [
+   "envs/gpu_adjusted/pyproject.toml",
+   "envs/gpu_adjusted/config.toml",
+   "results.gpu_adjusted.json",
+   "milvus_gpu_adjusted.ipynb"
+  ]
+ },
+ {
+  "title": "Full scale",
+  "detail": "The attribute-filtering study on the first 100 million vectors of SIFT1B, as in §7.5 · 64+ GB RAM and a GPU",
+  "path": "milvus_full_scale.ipynb",
+  "files": [
+   "envs/full_scale/pyproject.toml",
+   "envs/full_scale/config.toml",
+   "milvus_full_scale.ipynb"
+  ]
+ }
+]
