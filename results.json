@@ -1,0 +1,89 @@
+{
+ "filter_e_speedup_over_d_max": [
+  1.2853303321009668
+ ],
+ "filter_e_recall_minus_d_recall_min": [
+  0.0
+ ],
+ "filter_a_time_sel0_over_sel99": [
+  168.74068374889384
+ ],
+ "filter_b_logspread_over_a_logspread": [
+  0.12173256814785882
+ ],
+ "filter_d_time_over_best_abc_max": [
+  1.2779724495563807
+ ],
+ "filter_a_recall_min": [
+  1.0
+ ],
+ "filter_e_exhaustive_recall_min": [
+  1.0
+ ],
+ "partition_example_ok": [
+  true
+ ],
+ "mv_img_recall_minus_nra50_recall": [
+  0.05600000000000005
+ ],
+ "mv_img_speedup_over_nra": [
+  31.92021211757931
+ ],
+ "mv_img_recall_minus_nra_recall": [
+  0.04200000000000004
+ ],
+ "mv_fusion_speedup_over_img_min": [
+  6.191948539014063
+ ],
+ "mv_fusion_recall_minus_img_recall_min": [
+  0.5800000000000001
+ ],
+ "fusion_exact_recall_min": [
+  1.0
+ ],
+ "fusion_normalized_l2_recall_min": [
+  1.0
+ ],
+ "cache_blocked_speedup": [
+  1.8715031800341717
+ ],
+ "cache_blocked_recall_vs_unblocked": [
+  1.0
+ ],
+ "simd_auto_selected_widest": [
+  true
+ ],
+ "simd_wider_speedup": [
+  14.8734046207715
+ ],
+ "sq8h_topk_agreement": [
+  1.0
+ ],
+ "lsm_search_matches_live_set": [
+  true
+ ],
+ "lsm_snapshot_isolation_ok": [
+  true
+ ],
+ "lsm_new_snapshot_sees_updates": [
+  true
+ ],
+ "lsm_merge_policy_ok": [
+  true
+ ],
+ "lsm_gc_ok": [
+  true
+ ],
+ "lsm_paper_example_ok": [
+  true
+ ],
+ "_run": {
+  "environment": "minimal_cpu",
+  "date": "2026-11-18",
+  "machine": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "threads": 1,
+  "wall_seconds": 45.6,
+  "smoke": false,
+  "gpu": null
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "filter_e_speedup_over_d_max": [
+  1.7224131231300213
+ ],
+ "filter_e_recall_minus_d_recall_min": [
+  -0.01079999999999992
+ ],
+ "filter_a_time_sel0_over_sel99": [
+  163.3556917053215
+ ],
+ "filter_b_logspread_over_a_logspread": [
+  0.5244536271396966
+ ],
+ "filter_d_time_over_best_abc_max": [
+  1.6651077959262168
+ ],
+ "filter_a_recall_min": [
+  1.0
+ ],
+ "filter_e_exhaustive_recall_min": [
+  1.0
+ ],
+ "partition_example_ok": [
+  true
+ ],
+ "filter500_e_speedup_over_d_max": [
+  3.3633630388628184
+ ],
+ "filter500_e_recall_minus_d_recall_min": [
+  -0.021639999999999993
+ ],
+ "filter500_a_time_sel0_over_sel99": [
+  138.20049998592899
+ ],
+ "filter500_b_logspread_over_a_logspread": [
+  0.29443502785771875
+ ],
+ "filter500_d_time_over_best_abc_max": [
+  2.29282756340399
+ ],
+ "filter500_a_recall_min": [
+  1.0
+ ],
+ "filter500_e_exhaustive_recall_min": [
+  1.0
+ ],
+ "mv_img_recall_minus_nra50_recall": [
+  0.09400000000000003
+ ],
+ "mv_img_speedup_over_nra": [
+  69.13853129671654
+ ],
+ "mv_img_recall_minus_nra_recall": [
+  0.045000000000000095
+ ],
+ "mv_fusion_speedup_over_img_min": [
+  8.106840404103949
+ ],
+ "mv_fusion_recall_minus_img_recall_min": [
+  0.8200000000000001
+ ],
+ "fusion_exact_recall_min": [
+  1.0
+ ],
+ "fusion_normalized_l2_recall_min": [
+  1.0
+ ],
+ "cache_blocked_speedup": [
+  1.6833978209038292
+ ],
+ "cache_blocked_recall_vs_unblocked": [
+  1.0
+ ],
+ "simd_auto_selected_widest": [
+  true
+ ],
+ "simd_wider_speedup": [
+  5.969305983968406
+ ],
+ "sq8h_topk_agreement": [
+  1.0
+ ],
+ "sq8_gpu_over_cpu_time_min": [
+  6.030027813041612
+ ],
+ "sq8_gpu_cpu_gap_shrink": [
+  2.457185173048349
+ ],
+ "sq8h_speedup_over_best_pure_min": [
+  0.5111617014542347
+ ],
+ "lsm_search_matches_live_set": [
+  true
+ ],
+ "lsm_snapshot_isolation_ok": [
+  true
+ ],
+ "lsm_new_snapshot_sees_updates": [
+  true
+ ],
+ "lsm_merge_policy_ok": [
+  true
+ ],
+ "lsm_gc_ok": [
+  true
+ ],
+ "lsm_paper_example_ok": [
+  true
+ ],
+ "_run": {
+  "environment": "gpu_adjusted",
+  "date": "2026-11-18",
+  "machine": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "threads": 12,
+  "wall_seconds": 536.5,
+  "smoke": false,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+ }
+}
